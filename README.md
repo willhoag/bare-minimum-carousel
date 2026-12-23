@@ -1,3 +1,13 @@
+## Project retired / unmaintained
+
+This project is no longer maintained. No further updates or security fixes are planned.
+
+The legacy build and test tools are no longer maintained here.
+
+For a simple carousel, use a horizontal scroll container with CSS Scroll Snap.
+
+---
+
 # bare-minimum-carousel
 
 A **bare minimum responsive carousel** for the browser. It calculates the width of
